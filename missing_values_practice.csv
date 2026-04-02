@@ -1,0 +1,7 @@
+name,score,hours,team,remark
+A,80,3,red,ok
+B,,2,blue,
+C,90,,red,great
+D,70,4,,late
+E,,6,green,ok
+F,85,5,blue,

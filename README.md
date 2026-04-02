@@ -1,0 +1,23 @@
+#Pandasを使ってCSVの基本操作を練習した。
+＃＃　できること
+-read_csv
+-head/shape/describe
+-列選択
+-条件抽出
+-sort_values
+-groupby
+-fillna
+-drop
+-rename
+-新しい列の作成
+-to_csv
+-value_counts
+-apply
+-matplotlibによる可視化
+##使用ファイル
+-final_csv_practice.csv
+##学んだこと
+-DateFrameから一列/複数列を取り出す方法
+-条件抽出の書き方
+-欠損値処理の基本
+-CSV保存とグラフ作成の流れ

@@ -1,0 +1,17 @@
+import pandas as pd
+df=pd.read_csv("daily_tasks.csv")
+print(df.head(3))
+print(df.shape)
+print(df.describe())
+print(df["task"])
+print(df[["date","minutes"]])
+print(df[df["minutes"]>=40])
+print(df.sort_values("minutes"))
+print(df["task"].value_counts())
+df["double_minutes"]=df["minutes"]*2
+print(df.groupby("date")["minutes"].mean())
+print(df[(df["minutes"]>=40)&(df["task"]=="pandas")])
+print(df[(df["minutes"]>=40) | (df["task"]=="GitHub")])
+df.to_csv("daily_tasks_updated.csv",index=False)
+df["task_upper"]=df["task"].apply(lambda x: x.upper())
+print(df)

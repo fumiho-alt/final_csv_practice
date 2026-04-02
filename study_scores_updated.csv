@@ -1,0 +1,11 @@
+subject,score,hours,level,passed,memo,double_score
+Math,88,5,A,yes,reviewed,176
+English,76,3,B,yes,vocab weak,152
+Biology,92,6,A,yes,strong,184
+Chemistry,67,2,C,no,calculation,134
+Physics,81,4,B,yes,stable,162
+History,59,1,C,no,memorization,118
+Math,95,7,A,yes,mock exam,190
+English,84,4,B,yes,reading,168
+Biology,73,3,B,yes,graph mistake,146
+Chemistry,78,4,B,yes,improving,156

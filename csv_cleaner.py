@@ -1,0 +1,15 @@
+import pandas as pd
+df=pd.read_csv("sample.csv")
+print("=== head ===")
+print(df.head())
+print("=== shape ===")
+print(df.shape)
+print("=== describe ===")
+print(df.describe())
+print("===score column ===")
+print(df["score"])
+print("=== score > 70 ===")
+filtered_df=df[df["score"]>70]
+print(filtered_df)
+filtered_df.to_csv("cleaned_sample.csv",index=False)
+print("cleaned_sample.csvに保存しました")

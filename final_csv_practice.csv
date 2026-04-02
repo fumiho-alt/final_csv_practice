@@ -1,0 +1,10 @@
+date,task,minutes,category,score,hours,status,memo
+2026-04-01,LeedCode,35,coding,88,5,done,good
+2026-04-02,pandas,50,python,76,3,done,
+2026-04-02,GitHub README,25,github,92,6,done,strong
+2026-04-02,Research note,40,research,,2,notyet,check
+2026-04-03,Streamlit,55,python,59,,notyet,late
+2026-04-04,csv_summary,60,python,95,7,done,excellent
+2026-04-05,matplotlib,40,python,73,3,done,graph
+2026-04-06,LeedcCode,20,coding,78,,done,
+

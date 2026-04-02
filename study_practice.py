@@ -1,0 +1,20 @@
+import pandas as pd 
+df=pd.read_csv("study_scores.csv")
+
+print(df.head(3))
+print(df.shape)
+print(df.describe())
+print(df["score"])
+print(df[["score","subject"]])
+print(df[df["score"]>80])
+print(df.sort_values("score"))
+print(df["subject"].value_counts())
+df["double_score"]=df["score"]*2
+print(df)
+print(df.groupby("subject")["score"].mean())
+print(df[(df["score"]>80)&(df["hours"]>=4)])
+df.to_csv("study_scores_updated.csv",index=False)
+df["passed_flag"]=df["score"].apply(lambda x: "OK" if x>+80 else "NG")
+df=df.rename(columns={"memo": "note"})
+df=df.drop(columns=["passed"])
+print(df)
